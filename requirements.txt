@@ -1,0 +1,8 @@
+accelerate==1.14.0
+datasets==5.0.0
+huggingface_hub==1.23.0
+scikit-learn==1.7.2
+torch==2.11.0
+tqdm==4.68.4
+transformers==5.14.1
+vllm==0.25.1
